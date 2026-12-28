@@ -2,10 +2,6 @@ MIT License
 
 Copyright (c) 2026 Harsh Bhanushali
 
-This license applies to the source code in this repository (inference.py,
-app.py and Gujarati_TTS_Colab.ipynb). It does not apply to the model weights,
-which are licensed separately under CC-BY-NC-4.0; see README.md.
-
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
 in the Software without restriction, including without limitation the rights
