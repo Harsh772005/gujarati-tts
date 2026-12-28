@@ -39,7 +39,7 @@ The 0.7 GB model downloads from Hugging Face on first run.
 | **Samarth** | male | calm | `--voice samarth` | [listen](https://huggingface.co/HarshBhanushali7705/F5-TTS-for-Gujarati-Language/resolve/main/samples/voice_samarth.wav) | IIT Madras Indic TTS: the speaker the model was trained on (most reliable) |
 | **Priya** | female | conversational | `--voice priya` | [listen](https://huggingface.co/HarshBhanushali7705/F5-TTS-for-Gujarati-Language/resolve/main/samples/voice_priya.wav) | [AI4Bharat Rasa](https://huggingface.co/datasets/ai4bharat/Rasa), CC-BY-4.0 |
 
-Priya is **beta**. The model was fine-tuned on one male speaker, so it copies her voice zero-shot: her error rate is 5.5% against 0.0% for Samarth, and an occasional word may be unclear. A female fine-tune is planned. Run `python inference.py --list-voices` to see all voices, or use your own with `--ref-audio`.
+Priya is **beta**. The model was fine-tuned on one male speaker, so it copies her voice zero-shot: her error rate is 5.5% against 0.0% for Samarth, and an occasional word may be unclear. Run `python inference.py --list-voices` to see all voices, or use your own with `--ref-audio`.
 
 ## Files
 
