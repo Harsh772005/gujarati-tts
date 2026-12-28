@@ -1,0 +1,5 @@
+f5-tts>=1.0.0
+huggingface_hub>=0.24
+safetensors
+soundfile
+gradio>=4.0,<6
