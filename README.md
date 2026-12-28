@@ -47,7 +47,10 @@ Character error rate when a Gujarati speech recogniser ([whisper-gujarati-medium
 
 ## Licence and responsible use
 
-The model weights are **CC-BY-NC-4.0** (non-commercial), inherited from the F5-TTS base weights; training data from the [IIT Madras Indic TTS database](https://www.iitm.ac.in/donlab/indictts/). Only clone voices you have permission to use, and do not use this model to impersonate anyone or deceive listeners.
+- **Code** (`inference.py`, `app.py`, the notebook): [MIT](LICENSE).
+- **Model weights:** **CC-BY-NC-4.0** (non-commercial), inherited from the F5-TTS base weights; training data from the [IIT Madras Indic TTS database](https://www.iitm.ac.in/donlab/indictts/).
+
+Only clone voices you have permission to use, and do not use this model to impersonate anyone or deceive listeners.
 
 ## Author
 
