@@ -4,7 +4,7 @@
 [![Model on Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97-Model-yellow)](https://huggingface.co/HarshBhanushali7705/F5-TTS-for-Gujarati-Language)
 [![Showcase](https://img.shields.io/badge/%F0%9F%A4%97-Samples%20%26%20results-orange)](https://huggingface.co/spaces/HarshBhanushali7705/Gujarati-TTS)
 
-A Gujarati text-to-speech model fine-tuned from [F5-TTS](https://github.com/SWivid/F5-TTS) on about 19 hours of Gujarati studio speech. It reads native Gujarati script aloud and can speak in any voice from a 5–10 second reference clip.
+A Gujarati text-to-speech model fine-tuned from [F5-TTS](https://github.com/SWivid/F5-TTS) on just 3.9 hours of Gujarati studio speech from a single male speaker. It reads native Gujarati script aloud and can speak in other voices from a 5–10 second reference clip.
 
 **Listen to samples and see results:** [showcase page](https://huggingface.co/spaces/HarshBhanushali7705/Gujarati-TTS)
 
